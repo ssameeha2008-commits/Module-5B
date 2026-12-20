@@ -26,7 +26,7 @@ print(result)
 ```
 
 ## Output
-![Uploading image.png…]()
+<img width="560" height="498" alt="image" src="https://github.com/user-attachments/assets/4875acca-0153-4e07-8df9-846d72eb196b" />
 
 ## Result
 Thus,the program has been executed successfully.
