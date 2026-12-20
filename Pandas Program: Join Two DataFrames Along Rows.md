@@ -40,7 +40,7 @@ print(result_data)
 
 ## Output
 
-![Output](./outputs/pandas_concat_rows.png)
+<img width="560" height="446" alt="image" src="https://github.com/user-attachments/assets/523e5528-6ec7-4f21-842c-7528d1931398" />
 
 ## Result
 
